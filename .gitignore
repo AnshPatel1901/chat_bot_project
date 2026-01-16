@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+*.pyc
+__pycache__/
+
+# Model files
+models/
+
+# Environment variables
+.env
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE/Editor-specific files
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+.streamlit_cache/
+
+# Project docs and configs (optional, keep private copies out of git)
+.env.example
+diagnostics.py
+config.py
+SETUP.bat
+SETUP.sh
+utils.py

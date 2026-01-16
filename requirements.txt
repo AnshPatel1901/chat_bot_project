@@ -1,0 +1,13 @@
+# Local Chatbot - Requirements
+
+# Core Dependencies
+requests>=2.31.0              # HTTP library for Ollama API calls
+streamlit>=1.40.0             # Web UI framework (requires 1.40+ for st.audio_input)
+streamlit-option-menu>=0.3.2  # Sidebar menu component
+
+# Voice Dependencies (New)
+faster-whisper>=0.10.0        # Offline Speech-to-Text
+soundfile>=0.12.1             # Audio processing
+
+# Development/Testing
+python-dotenv>=1.0.0          # Environment variable management
